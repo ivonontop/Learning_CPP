@@ -1,0 +1,52 @@
+
+Segment 1: Core Basics (Watch Straight Through)
+
+• ✅ C++ tutorial for beginners
+• ✅ Variables and basic data types
+• ✅ Const
+• ✅ Namespaces
+• ✅ Typedef and type aliases
+• ✅ Arithmetic operators
+• ✅ Type conversion
+• ✅ User input
+• ✅ Useful math related functions
+• ⏭️ Skip: Hypotenuse calculator practice program
+• ✅ If statements
+• ✅ Switches
+• ⏭️ Skip: Console calculator program
+• ✅ Ternary operator
+• ✅ Logical operators
+• ⏭️ Skip: Temperature conversion program
+• ✅ Useful string methods in C++
+• ✅ While loops
+• ✅ Do while loops
+• ✅ For loops
+• ✅ Break & continue
+• ✅ Nested loops
+• ⏭️ Skip: Random number generator, Random event generator, Number guessing game
+
+Segment 2: Functions & Arrays (Watch, Skip Mini-Games)
+
+• ✅ User defined functions
+• ✅ Return keyword
+• ✅ Overloaded functions
+• ✅ Variable scope
+• ⏭️ Skip: Banking practice program, ROCK PAPER SCISSORS game
+• ✅ Arrays
+• ⏭️ Skip: Sizeof() operator
+• ✅ Iterate over an array
+• ✅ Foreach loop
+• ✅ Pass array to a function
+• ✅ Search an array for an element
+• ✅ Sort an array
+• ⏭️ Skip: Fill() function, Fill an array with user input
+• ✅ Multidimensional arrays
+• ⏭️ Skip: QUIZ GAME
+
+Segment 3: References & Recursion (Watch 2, Skip Pointers, Then Stop)
+
+• ✅ Pass by VALUE vs pass by REFERENCE (and Const parameters)
+• ⏭️ Skip: Memory addresses, Credit card validator program, Pointers, Null pointers, Tic-tac-toe, Dynamic memory
+• ✅ Recursion
+• 🛑 HARD STOP HERE (Skip Function templates, Structs, Enums, Classes, Constructors, Getters/setters, Inheritance).
+Save this checklist and hit play—want m
